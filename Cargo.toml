@@ -1,0 +1,11 @@
+[package]
+name = "rust_server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+hyper = { version = "0.14", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+rand = "0.8"
